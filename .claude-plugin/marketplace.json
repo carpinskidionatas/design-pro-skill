@@ -1,0 +1,12 @@
+{
+  "name": "design-pro",
+  "owner": { "name": "carpinskidionatas" },
+  "plugins": [
+    {
+      "name": "design-pro",
+      "source": "./",
+      "description": "Fluxo completo de design de sites e sistemas para o Claude Code: estética, banco de dados de design, shadcn/ui e verificação visual.",
+      "version": "1.0.0"
+    }
+  ]
+}

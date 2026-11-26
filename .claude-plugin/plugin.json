@@ -1,0 +1,8 @@
+{
+  "name": "design-pro",
+  "description": "Design de sites e sistemas sem cara de IA: direção estética (frontend-design + taste-skill), banco de estilos/paletas/fontes/UX (ui-ux-pro-max), shadcn/ui e verificação visual com Playwright/Chrome DevTools MCP.",
+  "version": "1.0.0",
+  "author": { "name": "carpinskidionatas" },
+  "license": "MIT AND Apache-2.0",
+  "keywords": ["design", "ui", "ux", "shadcn", "frontend", "playwright"]
+}
